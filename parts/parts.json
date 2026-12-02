@@ -1,0 +1,66 @@
+{
+ "note": "Sample glossy 3D parts (transparent PNG, CC BY 4.0, see LICENSE). size = [w, h] px. envelope/* are three pieces of one object: draw back, letter, front (PartRig).",
+ "parts": {
+  "coin": {
+   "size": [
+    748,
+    897
+   ],
+   "note": "blank face; spin = scaleX 1 -> 0.1 -> 1"
+  },
+  "gavel": {
+   "size": [
+    859,
+    943
+   ],
+   "note": "pivot = handle end, anchor [0.92, 0.92]; strike = rotate -25 deg about it"
+  },
+  "gear_blue": {
+   "size": [
+    900,
+    972
+   ],
+   "note": "idle = slow rotate"
+  },
+  "brain": {
+   "size": [
+    900,
+    907
+   ],
+   "note": "idle = scale pulse 1 -> 1.04"
+  },
+  "star": {
+   "size": [
+    808,
+    781
+   ]
+  },
+  "trophy": {
+   "size": [
+    893,
+    997
+   ]
+  },
+  "envelope/back": {
+   "size": [
+    616,
+    716
+   ],
+   "note": "rig base (draw first)"
+  },
+  "envelope/letter": {
+   "size": [
+    1079,
+    1292
+   ],
+   "note": "rig piece: x 0.21, y 0.22 (tucked) to y -0.25 (out), w 0.62 of the base width"
+  },
+  "envelope/front": {
+   "size": [
+    616,
+    716
+   ],
+   "note": "rig piece: the front pocket, same box as the base (draw last)"
+  }
+ }
+}
